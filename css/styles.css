@@ -1,281 +1,306 @@
-/* Importación de tipografía */
-@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700;800&display=swap');
-
-/* Regla global */
-* {
-    margin: 0;
-    padding: 0;
-}
-
-/* Header y navegación */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-    flex-wrap: wrap;
-    padding: 20px;
-    background-color: #0c2554;
-}
-
-.logo {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-/* Navbar Bootstrap */
-header .navbar {
-    flex: 1;
-    background-color: #0c2554;
-    padding: 0;
-}
-
-header .navbar .navbar-nav {
-    gap: 30px;
-}
-
-header .navbar .nav-link {
-    color: #ffffff;
-    font-size: 1rem;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-/* Contenido principal */
-main {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    padding: 30px 20px;
-}
-
-section {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 20px;
-    background-color: #0035ba;
-}
-
-/* Estilos generales */
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700;800&display=swap");
 body {
-    background-color: rgb(0, 128, 255);
-    color: #ffffff;
-    font-family: 'Work Sans', sans-serif;
+  background-color: rgb(0, 128, 255);
+  color: #ffffff;
+  font-family: "Work Sans", sans-serif;
 }
 
 h1 {
-    color: #ffffff;
-    font-size: 2.5rem;
-    font-weight: 800;
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: 800;
 }
 
 h2 {
-    color: hsl(25, 100%, 50%);
-    font-size: 1.75rem;
-    font-weight: 700;
+  color: hsl(25, 100%, 50%);
+  font-size: 1.75rem;
+  font-weight: 700;
 }
 
 p {
-    color: #ffffff;
-    font-size: 1.3rem;
-    font-weight: 400;
-    line-height: 1.6;
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.6;
 }
 
-/* Footer */
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 20px;
-    background-color: #0c2554;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-footer nav ul {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    list-style: none;
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 30px 20px;
 }
 
-/* Enlaces */
-.enlaceMenu {
-    color: #ffffff;
-    font-size: 1rem;
-    font-weight: 700;
-    text-decoration: none;
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background-color: #0035ba;
 }
 
-/* Enlace de contacto */
-.enlaceMail {
-    color: #ffffff;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-/* Contenedor de servicios */
-.tipos-servicios {
-    display: grid;
-    grid-template-areas:
-        "diagnostico"
-        "mantenimiento"
-        "optimizacion"
-        "hardware";
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-}
-
-.servicioDiagnostico {
-    grid-area: diagnostico;
-}
-
-.servicioMantenimiento {
-    grid-area: mantenimiento;
-}
-
-.servicioOptimizacion {
-    grid-area: optimizacion;
-}
-
-.servicioHardware {
-    grid-area: hardware;
-}
-
-/* Artículos dentro del contenedor */
-.tipos-servicios article {
-    padding: 20px;
-    border: 1px solid rgb(255, 255, 255);
-}
-
-/* Contenedor de preg. frecuentes */
-.preguntas-Frecuentes {
-    display: grid;
-    grid-template-areas:
-        "como-Trabajamos"
-        "garantia"
-        "logistica"
-        "tiempo-servicio";
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-}
-.como-Trabajamos {
-    grid-area: como-Trabajamos;
-}
-.garantia {
-    grid-area: garantia;
-}
-.logistica {
-    grid-area: logistica;
-}
-.tiempo-servicio {
-    grid-area: tiempo-servicio;
-}
-/* Artículos dentro del contenedor */
-.preguntas-Frecuentes article {
-    padding: 20px;
-    border: 1px solid rgb(255, 255, 255);
-}
-
-
-/* Adaptación de imágenes */
 figure {
-    width: 100%;
+  width: 100%;
 }
 
 img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-@media (max-width: 991.98px) {
-    header .navbar {
-        flex: 0 0 100%;
-    }
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-/* En escritorio se reorganizan las tarjetas y no toda la página */
-@media (min-width: 1024px) {
-    .tipos-servicios {
-        grid-template-areas:
-            "diagnostico mantenimiento"
-            "optimizacion hardware";
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        gap: 24px;
-    }
-    .preguntas-Frecuentes {
-    grid-template-areas:
-        "como-Trabajamos garantia"
-        "logistica tiempo-servicio";
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 24px;
-    }
+@media (max-width: 575.98px) {
+  main {
+    padding: 18px 12px;
+  }
+  section {
+    padding: 16px;
+  }
+  p {
+    font-size: 1rem;
+  }
 }
-.carousel-item img {
-    width: 100%;
-    height: 360px;
-    object-fit: contain;
-}
-
-@media (max-width: 767.98px) {
-    .carousel-item img {
-        height: 220px;
-    }
-}
-
-.nav-link,
-.enlaceMenu,
-.enlaceMail,
-button {
-    transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
-}
-
-.nav-link:hover,
-.enlaceMenu:hover,
-.enlaceMail:hover,
-button:hover {
-    color: hsl(25, 100%, 50%);
-}
-
-.nav-link:focus,
-.enlaceMenu:focus,
-.enlaceMail:focus,
-button:focus {
-    outline: 2px solid hsl(25, 100%, 50%);
-    outline-offset: 3px;
-}
-
-.nav-link:active,
-.enlaceMenu:active,
-.enlaceMail:active,
-button:active {
-    transform: scale(0.95);
-}
-header .navbar .nav-link:hover,
-header .navbar .nav-link:focus {
-    color: hsl(25, 100%, 50%);
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 20px;
+  background-color: #0c2554;
 }
 @media (max-width: 575.98px) {
-    header {
-        padding: 16px 12px;
-    }
+  header {
+    padding: 16px 12px;
+  }
+}
 
-    main {
-        padding: 18px 12px;
-    }
+.logo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
 
-    section {
-        padding: 16px;
-    }
+.navegacion-principal {
+  flex: 1;
+  padding: 0;
+  background-color: #0c2554;
+}
+@media (max-width: 991.98px) {
+  .navegacion-principal {
+    flex: 0 0 100%;
+  }
+}
 
-    p {
-        font-size: 1rem;
-    }
+.navegacion-lista {
+  gap: 30px;
+}
+@media (max-width: 575.98px) {
+  .navegacion-lista {
+    gap: 8px;
+  }
+}
 
-    header .navbar .navbar-nav {
-        gap: 8px;
-    }
+.navegacion-enlace {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.navegacion-enlace:hover, .navegacion-enlace:focus {
+  color: hsl(25, 100%, 50%);
+}
+.navegacion-enlace:focus {
+  outline: 2px solid hsl(25, 100%, 50%);
+  outline-offset: 3px;
+}
+.navegacion-enlace:active {
+  transform: scale(0.95);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  background-color: #0c2554;
+}
+footer nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.tipos-servicios {
+  display: grid;
+  grid-template-areas: "diagnostico" "mantenimiento" "optimizacion" "hardware";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.tipos-servicios .servicioDiagnostico {
+  grid-area: diagnostico;
+}
+.tipos-servicios .servicioMantenimiento {
+  grid-area: mantenimiento;
+}
+.tipos-servicios .servicioOptimizacion {
+  grid-area: optimizacion;
+}
+.tipos-servicios .servicioHardware {
+  grid-area: hardware;
+}
+.tipos-servicios article {
+  padding: 20px;
+  border: 1px solid #ffffff;
+}
+
+.preguntas-Frecuentes {
+  display: grid;
+  grid-template-areas: "como-Trabajamos" "garantia" "logistica" "tiempo-servicio";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.preguntas-Frecuentes .como-Trabajamos {
+  grid-area: como-Trabajamos;
+}
+.preguntas-Frecuentes .garantia {
+  grid-area: garantia;
+}
+.preguntas-Frecuentes .logistica {
+  grid-area: logistica;
+}
+.preguntas-Frecuentes .tiempo-servicio {
+  grid-area: tiempo-servicio;
+}
+.preguntas-Frecuentes article {
+  padding: 20px;
+  border: 1px solid #ffffff;
+}
+
+@media (min-width: 1024px) {
+  .tipos-servicios {
+    grid-template-areas: "diagnostico mantenimiento" "optimizacion hardware";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .preguntas-Frecuentes {
+    grid-template-areas: "como-Trabajamos garantia" "logistica tiempo-servicio";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+.contenido-nosotros {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 1024px) {
+  .contenido-nosotros {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.tarjeta-nosotros {
+  padding: 20px;
+  border: 1px solid #ffffff;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+.tarjeta-nosotros:hover {
+  transform: translateY(-4px);
+}
+
+.imagen-carrusel {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+}
+@media (max-width: 767.98px) {
+  .imagen-carrusel {
+    height: 220px;
+  }
+}
+
+.enlaceMenu,
+.enlaceMail,
+.boton-contacto {
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+}
+.enlaceMenu:hover,
+.enlaceMail:hover,
+.boton-contacto:hover {
+  color: hsl(25, 100%, 50%);
+}
+.enlaceMenu:focus,
+.enlaceMail:focus,
+.boton-contacto:focus {
+  outline: 2px solid hsl(25, 100%, 50%);
+  outline-offset: 3px;
+}
+.enlaceMenu:active,
+.enlaceMail:active,
+.boton-contacto:active {
+  transform: scale(0.95);
+}
+
+.enlaceMenu,
+.enlaceMail {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.enlaceMenu {
+  font-size: 1rem;
+}
+
+.boton-contacto {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #0c2554;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.contacto-contenido {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 1024px) {
+  .contacto-contenido {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.datos-contacto,
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid #ffffff;
+}
+
+.campo-contacto {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+  font: inherit;
+}
+.campo-contacto:focus {
+  outline: 2px solid hsl(25, 100%, 50%);
+  outline-offset: 2px;
 }

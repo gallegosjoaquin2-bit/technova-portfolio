@@ -1,0 +1,102 @@
+@use "../utilities/variables" as *;
+
+.tipos-servicios {
+  display: grid;
+  grid-template-areas:
+    "diagnostico"
+    "mantenimiento"
+    "optimizacion"
+    "hardware";
+  grid-template-columns: minmax(0, 1fr);
+  gap: $espacio-base;
+
+  .servicioDiagnostico {
+    grid-area: diagnostico;
+  }
+
+  .servicioMantenimiento {
+    grid-area: mantenimiento;
+  }
+
+  .servicioOptimizacion {
+    grid-area: optimizacion;
+  }
+
+  .servicioHardware {
+    grid-area: hardware;
+  }
+
+  article {
+    padding: $espacio-base;
+    border: 1px solid $color-borde;
+  }
+}
+
+.preguntas-Frecuentes {
+  display: grid;
+  grid-template-areas:
+    "como-Trabajamos"
+    "garantia"
+    "logistica"
+    "tiempo-servicio";
+  grid-template-columns: minmax(0, 1fr);
+  gap: $espacio-base;
+
+  .como-Trabajamos {
+    grid-area: como-Trabajamos;
+  }
+
+  .garantia {
+    grid-area: garantia;
+  }
+
+  .logistica {
+    grid-area: logistica;
+  }
+
+  .tiempo-servicio {
+    grid-area: tiempo-servicio;
+  }
+
+  article {
+    padding: $espacio-base;
+    border: 1px solid $color-borde;
+  }
+}
+
+@media (min-width: $breakpoint-tablet) {
+  .tipos-servicios {
+    grid-template-areas:
+      "diagnostico mantenimiento"
+      "optimizacion hardware";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .preguntas-Frecuentes {
+    grid-template-areas:
+      "como-Trabajamos garantia"
+      "logistica tiempo-servicio";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+.contenido-nosotros {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-base;
+
+  @media (min-width: $breakpoint-tablet) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.tarjeta-nosotros {
+  padding: $espacio-base;
+  border: 1px solid $color-borde;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}

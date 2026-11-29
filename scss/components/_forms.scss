@@ -1,0 +1,33 @@
+@use "../utilities/variables" as *;
+
+.contacto-contenido {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-base;
+
+  @media (min-width: $breakpoint-tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.datos-contacto,
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: $espacio-base;
+  border: 1px solid $color-borde;
+}
+
+.campo-contacto {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid $color-borde;
+  border-radius: 4px;
+  font: inherit;
+
+  &:focus {
+    outline: 2px solid $color-acento;
+    outline-offset: 2px;
+  }
+}

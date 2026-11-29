@@ -1,0 +1,41 @@
+@use "../utilities/variables" as *;
+
+.enlaceMenu,
+.enlaceMail,
+.boton-contacto {
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+
+  &:hover {
+    color: $color-acento;
+  }
+
+  &:focus {
+    outline: 2px solid $color-acento;
+    outline-offset: 3px;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.enlaceMenu,
+.enlaceMail {
+  color: $color-texto;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.enlaceMenu {
+  font-size: 1rem;
+}
+
+.boton-contacto {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: $radio-borde;
+  background-color: $color-header;
+  color: $color-texto;
+  font: inherit;
+  cursor: pointer;
+}
