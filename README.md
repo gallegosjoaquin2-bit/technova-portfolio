@@ -16,4 +16,4 @@ HTML, CSS y Bootstrap 5.
 
 ## Sitio publicado
 
-El enlace se agregará cuando se active GitHub Pages. 
+El enlace se agregará cuando se active GitHub Pages.https://gallegosjoaquin2-bit.github.io/technova-portfolio/
