@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -11,41 +11,68 @@
 <body>
     <header>
         <h1>Contacto Technova</h1>
-        <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <nav class="navegacion-principal navbar navbar-expand-lg" data-bs-theme="dark">
             <div class="container-fluid">
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuContacto" aria-controls="menuContacto" aria-expanded="false" aria-label="Abrir o cerrar menú">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuContacto" aria-controls="menuContacto" aria-expanded="false" aria-label="Abrir o cerrar menÃº">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menuContacto">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="../index.html">INICIO</a></li>
-                        <li class="nav-item"><a class="nav-link" href="nosotros.html">NOSOTROS</a></li>
-                        <li class="nav-item"><a class="nav-link" href="servicios.html">SERVICIOS</a></li>
-                        <li class="nav-item"><a class="nav-link" href="preguntasFrecuentes.html">PREGUNTAS FRECUENTES</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                    <ul class="navegacion-lista navbar-nav ms-auto">
+                        <li class="nav-item"><a class="navegacion-enlace nav-link" href="../index.html">INICIO</a></li>
+                        <li class="nav-item"><a class="navegacion-enlace nav-link" href="nosotros.html">NOSOTROS</a></li>
+                        <li class="nav-item"><a class="navegacion-enlace nav-link" href="servicios.html">SERVICIOS</a></li>
+                        <li class="nav-item"><a class="navegacion-enlace nav-link" href="preguntasFrecuentes.html">PREGUNTAS FRECUENTES</a></li>
+                        <li class="nav-item"><a class="navegacion-enlace nav-link" href="contacto.html">CONTACTO</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
-    <main>
-       <section>
-            <h2>Nuestros medios de contacto</h2>
-                <article>
-                    <p>¡Importante! En el asunto, especificá el motivo de tu consulta.</p>
-                    <ul>
-                        <li>Diagnóstico de PC</li>
-                        <li>Mantenimiento y limpieza</li>
-                        <li>Optimización de sistema</li>
-                        <li>Reparación de hardware</li>
-                      <li>Otros</li>
-                    </ul>
-                    <p>Podés escribirnos para hacernos llegar tus dudas o sugerencias.</p>
+   <main>
+    <section class="seccion-contacto">
+        <h2>Contactanos</h2>
+        <p>Completá el formulario y contanos qué necesitás. Te responderemos para coordinar el diagnóstico de tu equipo.</p>
+
+        <div class="contacto-contenido">
+            <article class="datos-contacto">
+                <h3>También podés encontrarnos</h3>
+                <p><strong>Correo:</strong>
                     <a class="enlaceMail" href="mailto:gallegosjoaquindos@gmail.com">gallegosjoaquindos@gmail.com</a>
-                    <p>Tambien estamos en Sarmiento 770 donde podes acercarte con tu PC.</p>
-                </article>
-        </section>
-    </main>
+                </p>
+                <p><strong>Dirección:</strong> Sarmiento 770</p>
+                <p><strong>Servicios:</strong></p>
+                <ul>
+                    <li>Diagnóstico de PC</li>
+                    <li>Mantenimiento y limpieza</li>
+                    <li>Optimización de sistema</li>
+                    <li>Reparación de hardware</li>
+                </ul>
+            </article>
+
+            <form class="formulario-contacto" action="mailto:gallegosjoaquindos@gmail.com" method="post" enctype="text/plain">
+                <label for="nombre">Nombre</label>
+                <input class="campo-contacto" type="text" id="nombre" name="Nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input class="campo-contacto" type="email" id="correo" name="Correo" required>
+
+                <label for="motivo">Motivo de consulta</label>
+                <select class="campo-contacto" id="motivo" name="Motivo">
+                    <option>Diagnóstico de PC</option>
+                    <option>Mantenimiento y limpieza</option>
+                    <option>Optimización de sistema</option>
+                    <option>Reparación de hardware</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea class="campo-contacto" id="mensaje" name="Mensaje" rows="5" required></textarea>
+
+                <button class="boton-contacto" type="submit">Enviar consulta</button>
+            </form>
+        </div>
+    </section>
+</main>
     <footer>
         <p>&copy; 2026 Technova. Todos los derechos reservados.</p>
         <nav> 
