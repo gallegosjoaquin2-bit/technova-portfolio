@@ -258,3 +258,24 @@ header .navbar .nav-link:hover,
 header .navbar .nav-link:focus {
     color: hsl(25, 100%, 50%);
 }
+@media (max-width: 575.98px) {
+    header {
+        padding: 16px 12px;
+    }
+
+    main {
+        padding: 18px 12px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    header .navbar .navbar-nav {
+        gap: 8px;
+    }
+}
