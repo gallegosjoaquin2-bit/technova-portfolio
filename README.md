@@ -1,6 +1,6 @@
 # Technova | Mundo PC
 
-Sitio web de Technova, dedicado a la reparación y el mantenimiento de computadoras.
+Sitio web de reparación y mantenimiento de computadoras.
 
 ## Páginas
 
@@ -12,8 +12,15 @@ Sitio web de Technova, dedicado a la reparación y el mantenimiento de computado
 
 ## Tecnologías
 
-HTML, CSS y Bootstrap 5.
+HTML, Bootstrap 5, Sass y CSS.
 
 ## Sitio publicado
 
-El enlace se agregará cuando se active GitHub Pages.https://gallegosjoaquin2-bit.github.io/technova-portfolio/
+https://gallegosjoaquin2-bit.github.io/technova-portfolio/
+
+## Compilar Sass
+
+Desde la carpeta del proyecto:
+
+```text
+npx sass scss/main.scss css/styles.css --no-source-map

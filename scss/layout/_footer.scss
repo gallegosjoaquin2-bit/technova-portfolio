@@ -1,0 +1,18 @@
+@use "../utilities/variables" as *;
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $espacio-base;
+  padding: $espacio-base;
+  background-color: $color-header;
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+  }
+}

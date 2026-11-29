@@ -1,0 +1,41 @@
+@use "../utilities/variables" as *;
+
+.navegacion-principal {
+  flex: 1;
+  padding: 0;
+  background-color: $color-header;
+
+  @media (max-width: $breakpoint-nav) {
+    flex: 0 0 100%;
+  }
+}
+
+.navegacion-lista {
+  gap: 30px;
+
+  @media (max-width: $breakpoint-small) {
+    gap: 8px;
+  }
+}
+
+.navegacion-enlace {
+  color: $color-texto;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+
+  &:hover,
+  &:focus {
+    color: $color-acento;
+  }
+
+  &:focus {
+    outline: 2px solid $color-acento;
+    outline-offset: 3px;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}

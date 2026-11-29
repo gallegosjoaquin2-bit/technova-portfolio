@@ -1,0 +1,21 @@
+@use "../utilities/variables" as *;
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: $espacio-base;
+  background-color: $color-header;
+
+  @media (max-width: $breakpoint-small) {
+    padding: 16px 12px;
+  }
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
