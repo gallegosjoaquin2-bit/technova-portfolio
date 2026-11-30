@@ -1,8 +1,6 @@
 @use "../utilities/variables" as *;
 
-.enlaceMenu,
-.enlaceMail,
-.boton-contacto {
+%interactivo {
   transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
 
   &:hover {
@@ -17,6 +15,12 @@
   &:active {
     transform: scale(0.95);
   }
+}
+
+.enlaceMenu,
+.enlaceMail,
+.boton-contacto {
+  @extend %interactivo;
 }
 
 .enlaceMenu,

@@ -1,5 +1,25 @@
+
 @mixin columna($separacion) {
   display: flex;
   flex-direction: column;
   gap: $separacion;
+}
+@mixin grilla-responsive(
+  $tablet,
+  $escritorio,
+  $columnas-tablet,
+  $columnas-escritorio,
+  $separacion
+) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $separacion;
+
+  @media (min-width: $tablet) {
+    grid-template-columns: repeat($columnas-tablet, minmax(0, 1fr));
+  }
+
+  @media (min-width: $escritorio) {
+    grid-template-columns: repeat($columnas-escritorio, minmax(0, 1fr));
+  }
 }

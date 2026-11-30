@@ -1,4 +1,5 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 .tipos-servicios {
   display: grid;
@@ -82,13 +83,13 @@
   }
 }
 .contenido-nosotros {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $espacio-base;
-
-  @media (min-width: $breakpoint-tablet) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  @include grilla-responsive(
+    $breakpoint-tablet,
+    $breakpoint-desktop,
+    2,
+    3,
+    $espacio-base
+  );
 }
 
 .tarjeta-nosotros {
