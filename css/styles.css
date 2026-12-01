@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700;800&display=swap");
 body {
-  background-color: rgb(0, 128, 255);
+  background-color: #0057b8;
   color: #ffffff;
   font-family: "Work Sans", sans-serif;
 }
@@ -240,6 +240,18 @@ footer nav ul {
 }
 .tarjeta-nosotros:hover {
   transform: translateY(-4px);
+}
+
+.tipos-servicios article,
+.preguntas-Frecuentes article,
+.tarjeta-nosotros {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.tipos-servicios article:hover,
+.preguntas-Frecuentes article:hover,
+.tarjeta-nosotros:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
 }
 
 .imagen-carrusel {

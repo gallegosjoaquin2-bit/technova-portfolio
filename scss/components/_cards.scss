@@ -101,3 +101,13 @@
     transform: translateY(-4px);
   }
 }
+.tipos-servicios article,
+.preguntas-Frecuentes article,
+.tarjeta-nosotros {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+  }
+}
